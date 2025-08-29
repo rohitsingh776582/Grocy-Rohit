@@ -42,6 +42,7 @@ var swiper = new Swiper(".product-slider", {
       slidesPerView: 1,
 
     },
+    
     750: {
       slidesPerView: 2,
     },
